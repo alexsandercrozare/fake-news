@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from "react";
+/*import { useState, useRef, useEffect } from "react";
 
 const menuLinks = [
   { label: "Início", href: "#" },
@@ -7,11 +7,11 @@ const menuLinks = [
   { label: "Entretenimento", href: "#" },
   { label: "Ciência", href: "#" },
   { label: "Sobre", href: "#" },
-];
+];*/
 const members = ["Mirella Sousa", "Ana Carolina", "Nicoly Monteiro", "Guilherme Rodrigues", "Marielly Fulana", "Nicolas Talvez"];
 
 export default function Navbar() {
-    const [menuOpen, setMenuOpen] = useState<boolean>(false);
+/*const [menuOpen, setMenuOpen] = useState<boolean>(false);
 const menuRef = useRef<HTMLDivElement>(null);
 
 useEffect(() => {
@@ -22,7 +22,7 @@ useEffect(() => {
   }
   document.addEventListener("mousedown", handleClickOutside);
   return () => document.removeEventListener("mousedown", handleClickOutside);
-}, []);
+}, []);*/
   return (
     <header className="bg-red-800 text-white">
       <div className="max-w-6xl mx-auto px-4 py-4 flex flex-col items-center gap-2">
