@@ -1,5 +1,5 @@
 import { news } from "../data/news";
-import NewsCard from "./Newscard";
+import NewsCard from "./NewsCard";
 
 export default function NewsFeed() {
   return (
