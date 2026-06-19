@@ -9,7 +9,7 @@ const menuLinks = [
   { label: "Ciência", href: "#" },
   { label: "Sobre", href: "#" },
 ];*/
-const members = ["Mirella Sousa", "Ana Carolina", "Nicoly Monteiro", "Guilherme Rodrigues", "Marielly Fulana", "Nicolas Talvez"];
+const members = ["Mirella Sousa", "Ana Carolina", "Nicoly Monteiro", "Guilherme Rodrigues", "Marielly", "Nicolas"];
 
 export default function Navbar() {
 /*const [menuOpen, setMenuOpen] = useState<boolean>(false);
